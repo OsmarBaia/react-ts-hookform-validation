@@ -52,7 +52,7 @@ export default function Login() {
             errorMessage={errors?.password?.message}
           />
           <Spacing />
-          <Button text="Entrar" />
+          <Button disabled={!isValid} text="Entrar" />
         </Column>
       </LoginContainer>
     </Container>
